@@ -1,0 +1,13 @@
+Juan,Ana
+Juan,Pedro
+Ana,Luisa
+Pedro,Luisa
+Ana,Carlos
+Pedro,Mateo
+Carlos,Sofia
+Carlos,Diego
+Luisa,Camila
+Mateo,Camila
+Diego,Camila
+Camila,Valeria
+Valeria,Mateo

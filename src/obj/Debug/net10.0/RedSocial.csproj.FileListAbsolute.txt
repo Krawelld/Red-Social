@@ -1,0 +1,14 @@
+c:\Users\WinterOS\Desktop\Red Social\src\bin\Debug\net10.0\RedSocial.exe
+c:\Users\WinterOS\Desktop\Red Social\src\bin\Debug\net10.0\RedSocial.deps.json
+c:\Users\WinterOS\Desktop\Red Social\src\bin\Debug\net10.0\RedSocial.runtimeconfig.json
+c:\Users\WinterOS\Desktop\Red Social\src\bin\Debug\net10.0\RedSocial.dll
+c:\Users\WinterOS\Desktop\Red Social\src\bin\Debug\net10.0\RedSocial.pdb
+c:\Users\WinterOS\Desktop\Red Social\src\obj\Debug\net10.0\RedSocial.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\WinterOS\Desktop\Red Social\src\obj\Debug\net10.0\RedSocial.AssemblyInfoInputs.cache
+c:\Users\WinterOS\Desktop\Red Social\src\obj\Debug\net10.0\RedSocial.AssemblyInfo.cs
+c:\Users\WinterOS\Desktop\Red Social\src\obj\Debug\net10.0\RedSocial.csproj.CoreCompileInputs.cache
+c:\Users\WinterOS\Desktop\Red Social\src\obj\Debug\net10.0\RedSocial.dll
+c:\Users\WinterOS\Desktop\Red Social\src\obj\Debug\net10.0\refint\RedSocial.dll
+c:\Users\WinterOS\Desktop\Red Social\src\obj\Debug\net10.0\RedSocial.pdb
+c:\Users\WinterOS\Desktop\Red Social\src\obj\Debug\net10.0\RedSocial.genruntimeconfig.cache
+c:\Users\WinterOS\Desktop\Red Social\src\obj\Debug\net10.0\ref\RedSocial.dll
